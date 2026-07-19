@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aetheria Calc - A premium, modern, responsive, and tactile web calculator with real-time evaluation and keyboard support.">
+  <title>Aetheria Calc | Premium Tactile Calculator</title>
+  
+  <!-- Google Fonts - Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for modern interactive symbols -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calc-wrapper">
+    <!-- Main Calculator Container -->
+    <div class="calc-container" id="calculator" role="application" aria-label="Aetheria Calculator">
+      
+      <!-- Premium Header / Branding -->
+      <div class="calc-header">
+        <span class="calc-brand">
+          <i class="fa-solid fa-wand-magic-sparkles brand-icon"></i>
+          AETHER CALC
+        </span>
+        <div class="calc-status">
+          <span class="status-dot green"></span>
+          <span class="status-text">Ready</span>
+        </div>
+      </div>
+      
+      <!-- Display Panel -->
+      <div class="calc-display" aria-live="polite">
+        <!-- Scrollable full expression view -->
+        <div class="display-expression" id="display-expression" aria-label="Expression history"></div>
+        <!-- Primary result and active entry view -->
+        <div class="display-result-container">
+          <span class="error-badge" id="error-badge" style="display: none;">Error</span>
+          <div class="display-result" id="display-result" aria-label="Current entry or result">0</div>
+        </div>
+      </div>
+      
+      <!-- Keypad -->
+      <div class="calc-keypad">
+        <!-- Row 1: Functionals & Division -->
+        <button class="btn btn-func" id="key-ac" data-action="clear" aria-label="Clear All">AC</button>
+        <button class="btn btn-func btn-icon" id="key-backspace" data-action="backspace" aria-label="Delete last character">
+          <i class="fa-solid fa-delete-left"></i>
+        </button>
+        <button class="btn btn-func" id="key-percent" data-action="percent" data-val="%" aria-label="Percentage">%</button>
+        <button class="btn btn-operator" id="key-divide" data-val="/" aria-label="Divide by"><i class="fa-solid fa-divide"></i></button>
+
+        <!-- Row 2: 7, 8, 9, Multiplication -->
+        <button class="btn btn-num" data-val="7" aria-label="7">7</button>
+        <button class="btn btn-num" data-val="8" aria-label="8">8</button>
+        <button class="btn btn-num" data-val="9" aria-label="9">9</button>
+        <button class="btn btn-operator" id="key-multiply" data-val="*" aria-label="Multiply by"><i class="fa-solid fa-xmark"></i></button>
+
+        <!-- Row 3: 4, 5, 6, Subtraction -->
+        <button class="btn btn-num" data-val="4" aria-label="4">4</button>
+        <button class="btn btn-num" data-val="5" aria-label="5">5</button>
+        <button class="btn btn-num" data-val="6" aria-label="6">6</button>
+        <button class="btn btn-operator" id="key-subtract" data-val="-" aria-label="Subtract"><i class="fa-solid fa-minus"></i></button>
+
+        <!-- Row 4: 1, 2, 3, Addition -->
+        <button class="btn btn-num" data-val="1" aria-label="1">1</button>
+        <button class="btn btn-num" data-val="2" aria-label="2">2</button>
+        <button class="btn btn-num" data-val="3" aria-label="3">3</button>
+        <button class="btn btn-operator" id="key-add" data-val="+" aria-label="Add"><i class="fa-solid fa-plus"></i></button>
+
+        <!-- Row 5: Toggle, 0, Decimal, Equals -->
+        <button class="btn btn-func" id="key-toggle" data-action="toggle-sign" aria-label="Toggle Positive or Negative">+/-</button>
+        <button class="btn btn-num" data-val="0" aria-label="0">0</button>
+        <button class="btn btn-num" data-val="." aria-label="Decimal Point">.</button>
+        <button class="btn btn-equals" id="key-equals" data-action="equals" aria-label="Equals"><i class="fa-solid fa-equals"></i></button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="calc-footer">
+    <p>&copy; 2026 Aetheria Calc. Designed for visual excellence and tactile feel.</p>
+  </footer>
+
+  <!-- Script Loader -->
+  <script src="script.js"></script>
+</body>
+</html>
