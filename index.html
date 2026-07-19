@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Subha A, a passionate Computer Science Engineering student and Aspiring Python Full Stack Developer. View projects, skills, and resume.">
+    <title>Subha A | Computer Science Student & Aspiring Full Stack Developer</title>
+    <!-- Google Fonts: Outfit and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                Subha<span class="accent-dot">.</span>A
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu" id="mobile-toggle">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="primary-navigation" data-visible="false">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section full-screen flex-center">
+            <div class="glow-container">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="container hero-container grid-two-columns">
+                <div class="hero-content fade-in-element">
+                    <span class="hero-badge"><i class="fa-solid fa-graduation-cap"></i> CSE Student</span>
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Subha A</span></h1>
+                    <h2 class="hero-subtitle">Computer Science Engineering Student | Aspiring Python Full Stack Developer</h2>
+                    <p class="hero-intro">
+                        Passionate about crafting robust web systems, writing efficient python code, and building elegant user experiences. I thrive on translating complex problems into clean, functional applications.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="view-projects-btn">
+                            <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="assets/resume.pdf" download="Subha_A_Resume.pdf" class="btn btn-secondary" id="hero-resume-btn">
+                            <i class="fa-solid fa-download"></i> <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-graphics fade-in-element flex-center">
+                    <div class="graphic-wrapper">
+                        <div class="code-editor-mock">
+                            <div class="editor-header">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                                <span class="editor-title">developer.py</span>
+                            </div>
+                            <div class="editor-body">
+                                <span class="code-line"><span class="keyword">class</span> <span class="class-name">Developer</span>:</span>
+                                <span class="code-line indent"><span class="keyword">def</span> <span class="method-name">__init__</span>(<span class="param">self</span>):</span>
+                                <span class="code-line indent-2"><span class="param">self</span>.name = <span class="string">"Subha A"</span></span>
+                                <span class="code-line indent-2"><span class="param">self</span>.role = <span class="string">"CSE Student"</span></span>
+                                <span class="code-line indent-2"><span class="param">self</span>.focus = [<span class="string">"Python"</span>, <span class="string">"Web Dev"</span>]</span>
+                                <span class="code-line indent"><span class="keyword">def</span> <span class="method-name">code</span>(<span class="param">self</span>):</span>
+                                <span class="code-line indent-2"><span class="keyword">return</span> <span class="string">"Building elegant solutions"</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Me section">
+                <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="sub-heading">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="heading-underline"></div>
+                </div>
+                
+                <div class="about-grid grid-two-columns fade-in-element">
+                    <div class="about-image-wrapper flex-center">
+                        <div class="profile-image-container">
+                            <img src="assets/images/profile.png" alt="Subha A Profile Photo" class="profile-img" loading="lazy">
+                            <div class="profile-card-back"></div>
+                            <div class="profile-badge">
+                                <span class="badge-num">2+</span>
+                                <span class="badge-lbl">Years Coding</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details">
+                        <h3 class="about-subtitle">Building Software to Solve Problems</h3>
+                        <p class="about-desc">
+                            Hello! I am Subha A, a Computer Science Engineering student. I am deeply passionate about building interactive, scalable, and responsive web applications. My coding journey revolves around writing clean, efficient, and well-structured code.
+                        </p>
+                        <p class="about-desc">
+                            My areas of interest include Web Development, Python Programming, and Full Stack Development. I love combining logic and creativity to build applications that deliver an outstanding user experience.
+                        </p>
+                        
+                        <div class="interest-grid">
+                            <div class="interest-tag"><i class="fa-solid fa-code text-blue"></i> Web Development</div>
+                            <div class="interest-tag"><i class="fa-brands fa-python text-blue"></i> Python Programming</div>
+                            <div class="interest-tag"><i class="fa-solid fa-layer-group text-blue"></i> Full Stack Systems</div>
+                            <div class="interest-tag"><i class="fa-solid fa-database text-blue"></i> Database Management</div>
+                        </div>
+                        
+                        <div class="about-stats-container">
+                            <div class="stat-card">
+                                <span class="stat-number">9.2</span>
+                                <span class="stat-label">Academics CGPA</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding section-bg-alt">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="sub-heading">My Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="heading-underline"></div>
+                </div>
+                
+                <div class="skills-grid fade-in-element">
+                    <!-- HTML Card -->
+                    <div class="skill-card-wrapper">
+                        <div class="skill-card" data-skill-value="95">
+                            <div class="skill-icon-box">
+                                <i class="fa-brands fa-html5 skill-icon html-color"></i>
+                            </div>
+                            <h3 class="skill-name">HTML</h3>
+                            <div class="skill-progress-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill html-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <p class="skill-description">Structuring accessible, clean, and semantic web layouts.</p>
+                        </div>
+                    </div>
+
+                    <!-- CSS Card -->
+                    <div class="skill-card-wrapper">
+                        <div class="skill-card" data-skill-value="90">
+                            <div class="skill-icon-box">
+                                <i class="fa-brands fa-css3-alt skill-icon css-color"></i>
+                            </div>
+                            <h3 class="skill-name">CSS</h3>
+                            <div class="skill-progress-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill css-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <p class="skill-description">Styling with modern features like Flexbox, Grid, and Custom Animations.</p>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript Card -->
+                    <div class="skill-card-wrapper">
+                        <div class="skill-card" data-skill-value="85">
+                            <div class="skill-icon-box">
+                                <i class="fa-brands fa-js skill-icon js-color"></i>
+                            </div>
+                            <h3 class="skill-name">JavaScript</h3>
+                            <div class="skill-progress-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill js-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <p class="skill-description">Developing interactive frontend behaviors and dynamic user interfaces.</p>
+                        </div>
+                    </div>
+
+                    <!-- Python Card -->
+                    <div class="skill-card-wrapper">
+                        <div class="skill-card" data-skill-value="90">
+                            <div class="skill-icon-box">
+                                <i class="fa-brands fa-python skill-icon python-color"></i>
+                            </div>
+                            <h3 class="skill-name">Python</h3>
+                            <div class="skill-progress-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill python-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <p class="skill-description">Writing clean backend logic, automation scripts, and full stack API endpoints.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="sub-heading">Recent Work</span>
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="heading-underline"></div>
+                </div>
+                
+                <div class="projects-grid fade-in-element">
+                    <!-- Project 1: Image Gallery -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/project_gallery.png" alt="Image Gallery Project Preview" class="project-img" loading="lazy">
+                            <div class="project-overlay flex-center">
+                                <span class="overlay-text">Responsive Gallery</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Image Gallery</h3>
+                            <p class="project-description">
+                                A responsive image gallery built using HTML, CSS, and JavaScript with image preview modals, filter transitions, elegant hover effects, and a fluid responsive grid layout.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-icon btn-demo" aria-label="View live demo of Image Gallery"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+                                <a href="#" class="btn btn-icon btn-github" aria-label="View Image Gallery source code on GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Web Server Setup -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/project_server.png" alt="Web Server Setup Project Preview" class="project-img" loading="lazy">
+                            <div class="project-overlay flex-center">
+                                <span class="overlay-text">Network Hosting</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Web Server Setup</h3>
+                            <p class="project-description">
+                                Installed and configured a local web server system. Hosted custom webpages with multiple, hot-swappable stylesheets, and successfully accessed the site across multiple local network clients.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Apache/Nginx</span>
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">Networking</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-icon btn-demo" aria-label="View web server demo configuration"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+                                <a href="#" class="btn btn-icon btn-github" aria-label="View Web Server configurations on GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Calculator -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/project_calculator.png" alt="Calculator Project Preview" class="project-img" loading="lazy">
+                            <div class="project-overlay flex-center">
+                                <span class="overlay-text">Responsive Math App</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Calculator</h3>
+                            <p class="project-description">
+                                A responsive, modern calculator supporting all basic arithmetic operations, complete keyboard event inputs, real-time expression calculation, memory, and smooth visual feedback.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-icon btn-demo" aria-label="Use the Live Calculator demo"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+                                <a href="#" class="btn btn-icon btn-github" aria-label="View Calculator repository on GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section section-padding section-bg-alt">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="sub-heading">My Background</span>
+                    <h2 class="section-title">Resume Summary</h2>
+                    <div class="heading-underline"></div>
+                </div>
+
+                <div class="resume-grid grid-two-columns fade-in-element">
+                    <div class="resume-info-column">
+                        <h3 class="resume-column-title"><i class="fa-solid fa-user-graduate text-blue"></i> Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-duration">2023 - Present</span>
+                                <h4 class="timeline-title">Bachelor of Engineering in CSE</h4>
+                                <h5 class="timeline-subtitle">Anna University Affiliated College</h5>
+                                <p class="timeline-details">Currently pursuing Computer Science Engineering. Consistent academic performer with CGPA 9.2. Focusing on Web Engineering, Data Structures, and Python Full Stack systems.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-duration">2021 - 2023</span>
+                                <h4 class="timeline-title">Higher Secondary School Education</h4>
+                                <h5 class="timeline-subtitle">State Board of School Examinations</h5>
+                                <p class="timeline-details">Specialized in Physics, Chemistry, Computer Science, and Mathematics. Graduated with top marks.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resume-info-column">
+                        <h3 class="resume-column-title"><i class="fa-solid fa-gears text-blue"></i> Technical Focus</h3>
+                        <div class="skills-highlight-container">
+                            <div class="skills-category">
+                                <h4>Frontend Architecture</h4>
+                                <p>HTML5, Semantic UI, CSS3, Flexbox/Grid, Responsive layouts, Vanilla ES6 JavaScript, Dynamic DOM Manipulations.</p>
+                            </div>
+                            <div class="skills-category">
+                                <h4>Backend & Data</h4>
+                                <p>Python Programming, Basic Web Server Architectures, Routing, Relational Databases (MySQL/PostgreSQL), Data Structures.</p>
+                            </div>
+                            <div class="skills-category">
+                                <h4>Tools & Methodologies</h4>
+                                <p>Git/GitHub version control, Chrome Developer Tools, Apache/Nginx local setups, Agile workflows.</p>
+                            </div>
+                        </div>
+
+                        <div class="resume-download-wrapper flex-center">
+                            <a href="assets/resume.pdf" download="Subha_A_Resume.pdf" class="btn btn-primary" id="download-resume-btn">
+                                <i class="fa-solid fa-circle-down"></i> Download Complete Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-element">
+                    <span class="sub-heading">Let's Connect</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="heading-underline"></div>
+                </div>
+
+                <div class="contact-grid grid-two-columns fade-in-element">
+                    <div class="contact-info">
+                        <h3 class="contact-title">Get in Touch</h3>
+                        <p class="contact-description">
+                            Feel free to reach out if you have any questions, project ideas, or networking opportunities. I will get back to you as soon as possible!
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-item-box">
+                                <div class="contact-item-icon flex-center">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:subha.a.cse@gmail.com" class="contact-value" id="email-link">subha.a.cse@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-box">
+                                <div class="contact-item-icon flex-center">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+919876543210" class="contact-value" id="phone-link">+91 98765 43210</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-box">
+                                <div class="contact-item-icon flex-center">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-icons-wrapper">
+                            <a href="#" class="social-icon-link flex-center" aria-label="LinkedIn Profile" id="linkedin-social"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon-link flex-center" aria-label="GitHub Profile" id="github-social"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-icon-link flex-center" aria-label="Twitter Profile" id="twitter-social"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="your.email@example.com" required>
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea id="message" name="message" class="form-input" rows="5" placeholder="Hi Subha, I'd like to collaborate..." required></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scroll-to-Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top-btn" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">Subha<span class="accent-dot">.</span>A</a>
+                <p>Computer Science Engineering Student & Aspiring Full Stack Python Developer</p>
+            </div>
+            
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Subha A. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
